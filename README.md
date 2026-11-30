@@ -55,11 +55,17 @@ Screenshots of both report pages will be included here.
 - Interactive Dashboard Design
 - Data Analysis and Visualization
 
-## Project Files
-- Dataset
-- Power BI PBIX report
-- Dashboard screenshots
-- SQL scripts (if applicable)
-
 ## Project Status
 Dashboard developed. Documentation and portfolio presentation in progress.
+
+### Page 2 – Insurance Policy Details
+
+This page provides detailed, record-level insurance information, including:
+- Policy Number
+- Customer ID
+- Claim Number
+- Customer Age and Gender
+- Policy Type filtering
+- Drill-through functionality for detailed analysis
+
+The page supports detailed exploration of individual insurance records.
